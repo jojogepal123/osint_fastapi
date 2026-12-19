@@ -21,6 +21,8 @@ from pathlib import Path
 import json, tempfile
 import httpx
 from telegram import start_client, stop_client, lookup_telegram_user
+from rate_limit import limiter as shared_limiter
+from focus_router import router as focus_router
 
 # Get absolute paths
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))  
@@ -36,7 +38,7 @@ logging.basicConfig(
 logging.getLogger("telethon").setLevel(logging.ERROR)
 logger = logging.getLogger(__name__)
 
-limiter = Limiter(key_func=get_remote_address)
+limiter = shared_limiter
 app = FastAPI()
 app.state.limiter = limiter
 app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
@@ -54,13 +56,26 @@ async def verify_api_key(key: str = Security(api_key_header)):
         raise HTTPException(status_code=401, detail="Invalid or missing API key.")
 # ─────────────────────────────────────────────────────────────────────────────
 
+app.include_router(
+    focus_router,
+    prefix="/api/focus",
+    dependencies=[Depends(verify_api_key)],
+)
+
+
 @app.on_event("startup")
 async def startup_event():
-    await start_client()
+    # Temporarily disabled for local focus-check testing: this dev container's
+    # session.session isn't authenticated, so start_client() falls back to an
+    # interactive phone prompt and crashes the whole app on boot. Revert this
+    # (uncomment) once Telegram is needed again.
+    # await start_client()
+    pass
 
 @app.on_event("shutdown")
 async def shutdown_event():
-    await stop_client()
+    # await stop_client()
+    pass
 
 ghunt_runner = GHuntRunner()
 

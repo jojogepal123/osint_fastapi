@@ -1,0 +1,4724 @@
+{
+ "_note": "Recovery-flow targets. exists/not_exists = response text signals. 'generic':true matlab site hamesha 'sent' dikhata hai (existence confirm nahi).",
+ "targets": [
+  {
+   "name": "Netflix",
+   "category": "Entertainment",
+   "url": "https://www.netflix.com/loginhelp",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "submit_text": "Email Me",
+   "accepts": "both",
+   "not_exists": [
+    "couldn't find",
+    "can't find",
+    "no account",
+    "not found",
+    "isn't associated",
+    "not registered"
+   ],
+   "exists": [
+    "sent",
+    "check your",
+    "code"
+   ]
+  },
+  {
+   "name": "Goodreads",
+   "category": "Entertainment",
+   "url": "https://www.goodreads.com/user/forgot_password",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "submit_text": "Continue",
+   "accepts": "both",
+   "not_exists": [
+    "weren't able to identify",
+    "couldn't find",
+    "no account",
+    "not found",
+    "not registered"
+   ],
+   "exists": [
+    "sent",
+    "check your",
+    "email"
+   ]
+  },
+  {
+   "name": "ZEE5",
+   "category": "Entertainment",
+   "url": "https://www.zee5.com/forgot-password",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "submit_text": "Continue",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "no account",
+    "doesn't exist",
+    "couldn't find"
+   ],
+   "exists": [
+    "sent",
+    "otp",
+    "code"
+   ],
+   "generic": true
+  },
+  {
+   "name": "SoundCloud",
+   "category": "Entertainment",
+   "url": "https://soundcloud.com/forgot-password",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "submit": "button[type=submit]",
+   "accepts": "both",
+   "not_exists": [
+    "couldn't find",
+    "no account",
+    "not found",
+    "not registered"
+   ],
+   "exists": [
+    "sent",
+    "code"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Pi Network",
+   "category": "Social",
+   "url": "https://minepi.com/login",
+   "input": "#user_login",
+   "password_field": "#user_pass",
+   "submit": "#wp-submit",
+   "accepts": "both",
+   "not_exists": [
+    "unknown email address",
+    "unknown username",
+    "invalid username",
+    "not registered"
+   ],
+   "exists": [
+    "incorrect",
+    "the password you entered for"
+   ]
+  },
+  {
+   "name": "Reddit",
+   "category": "Social",
+   "url": "https://www.reddit.com/password",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "submit_text": "Reset password",
+   "accepts": "both",
+   "not_exists": [
+    "couldn't find",
+    "no account",
+    "not found",
+    "not registered"
+   ],
+   "exists": [
+    "sent",
+    "code"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Swiggy",
+   "category": "Food",
+   "url": "https://www.swiggy.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Zomato",
+   "category": "Food",
+   "url": "https://www.zomato.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Domino's",
+   "category": "Food",
+   "url": "https://www.dominos.co.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "EatSure",
+   "category": "Food",
+   "url": "https://www.eatsure.com/login",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Faasos",
+   "category": "Food",
+   "url": "https://www.faasos.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Blinkit",
+   "category": "Food",
+   "url": "https://blinkit.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Zepto",
+   "category": "Food",
+   "url": "https://www.zepto.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "BigBasket",
+   "category": "Food",
+   "url": "https://www.bigbasket.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Licious",
+   "category": "Food",
+   "url": "https://www.licious.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Box8",
+   "category": "Food",
+   "url": "https://box8.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "FreshMenu",
+   "category": "Food",
+   "url": "https://www.freshmenu.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "EazyDiner",
+   "category": "Food",
+   "url": "https://www.eazydiner.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Magicpin",
+   "category": "Food",
+   "url": "https://magicpin.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "JioMart",
+   "category": "Food",
+   "url": "https://www.jiomart.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ]
+  },
+  {
+   "name": "DoorDash",
+   "category": "Food Intl",
+   "url": "https://www.doordash.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Uber Eats",
+   "category": "Food Intl",
+   "url": "https://www.ubereats.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Grubhub",
+   "category": "Food Intl",
+   "url": "https://www.grubhub.com/login",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Deliveroo",
+   "category": "Food Intl",
+   "url": "https://deliveroo.co.uk/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Glovo",
+   "category": "Food Intl",
+   "url": "https://glovoapp.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Wolt",
+   "category": "Food Intl",
+   "url": "https://wolt.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "foodpanda",
+   "category": "Food Intl",
+   "url": "https://www.foodpanda.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "iFood",
+   "category": "Food Intl",
+   "url": "https://www.ifood.com.br/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "SkipTheDishes",
+   "category": "Food Intl",
+   "url": "https://www.skipthedishes.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Bolt Food",
+   "category": "Food Intl",
+   "url": "https://food.bolt.eu/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "1mg",
+   "category": "Medicine",
+   "url": "https://www.1mg.com/login",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "PharmEasy",
+   "category": "Medicine",
+   "url": "https://pharmeasy.in/login",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Amazon India",
+   "category": "Shopping",
+   "url": "https://www.amazon.in/ap/signin",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": false
+  },
+  {
+   "name": "Flipkart",
+   "category": "Shopping",
+   "url": "https://www.flipkart.com/account/login",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Myntra",
+   "category": "Shopping",
+   "url": "https://www.myntra.com/login",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Nykaa",
+   "category": "Shopping",
+   "url": "https://www.nykaa.com/login",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Meesho",
+   "category": "Shopping",
+   "url": "https://www.meesho.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Ajio",
+   "category": "Shopping",
+   "url": "https://www.ajio.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Tata Cliq",
+   "category": "Shopping",
+   "url": "https://www.tatacliq.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "FirstCry",
+   "category": "Shopping",
+   "url": "https://www.firstcry.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Lenskart",
+   "category": "Shopping",
+   "url": "https://www.lenskart.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Purplle",
+   "category": "Shopping",
+   "url": "https://www.purplle.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Croma",
+   "category": "Shopping",
+   "url": "https://www.croma.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Reliance Digital",
+   "category": "Shopping",
+   "url": "https://www.reliancedigital.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Pepperfry",
+   "category": "Shopping",
+   "url": "https://www.pepperfry.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Decathlon",
+   "category": "Shopping",
+   "url": "https://www.decathlon.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Nykaa Fashion",
+   "category": "Shopping",
+   "url": "https://www.nykaafashion.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Clovia",
+   "category": "Shopping",
+   "url": "https://www.clovia.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Bewakoof",
+   "category": "Shopping",
+   "url": "https://www.bewakoof.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Amazon",
+   "category": "Shopping Intl",
+   "url": "https://www.amazon.com/ap/signin",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": false
+  },
+  {
+   "name": "eBay",
+   "category": "Shopping Intl",
+   "url": "https://www.ebay.com/signin",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Walmart",
+   "category": "Shopping Intl",
+   "url": "https://www.walmart.com/account/login",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "AliExpress",
+   "category": "Shopping Intl",
+   "url": "https://www.aliexpress.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Temu",
+   "category": "Shopping Intl",
+   "url": "https://www.temu.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Shein",
+   "category": "Shopping Intl",
+   "url": "https://www.shein.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Etsy",
+   "category": "Shopping Intl",
+   "url": "https://www.etsy.com/signin",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Wayfair",
+   "category": "Shopping Intl",
+   "url": "https://www.wayfair.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Shopee",
+   "category": "Shopping Intl",
+   "url": "https://shopee.sg/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Zalando",
+   "category": "Shopping Intl",
+   "url": "https://www.zalando.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "ASOS",
+   "category": "Shopping Intl",
+   "url": "https://www.asos.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Nike",
+   "category": "Shopping Intl",
+   "url": "https://www.nike.com/login",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Sephora",
+   "category": "Shopping Intl",
+   "url": "https://www.sephora.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password",
+    "cannot find"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Zerodha (Kite)",
+   "category": "Finance",
+   "url": "https://kite.zerodha.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Groww",
+   "category": "Finance",
+   "url": "https://groww.in/login",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Angel One",
+   "category": "Finance",
+   "url": "https://www.angelone.in/login",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Upstox",
+   "category": "Finance",
+   "url": "https://login.upstox.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "5paisa",
+   "category": "Finance",
+   "url": "https://www.5paisa.com/login",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Dhan",
+   "category": "Finance",
+   "url": "https://login.dhan.co/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Fyers",
+   "category": "Finance",
+   "url": "https://login.fyers.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Alice Blue",
+   "category": "Finance",
+   "url": "https://ant.aliceblueonline.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Samco",
+   "category": "Finance",
+   "url": "https://www.samco.in/login",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "ICICI Direct",
+   "category": "Finance",
+   "url": "https://secure.icicidirect.com/login",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "HDFC Securities",
+   "category": "Finance",
+   "url": "https://www.hdfcsec.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Kotak Securities",
+   "category": "Finance",
+   "url": "https://www.kotaksecurities.com/login",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "SBI Securities",
+   "category": "Finance",
+   "url": "https://www.sbisecurities.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Axis Direct",
+   "category": "Finance",
+   "url": "https://www.axisdirect.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Motilal Oswal",
+   "category": "Finance",
+   "url": "https://www.motilaloswal.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Sharekhan",
+   "category": "Finance",
+   "url": "https://www.sharekhan.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "IIFL",
+   "category": "Finance",
+   "url": "https://www.indiainfoline.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Reliance Securities",
+   "category": "Finance",
+   "url": "https://www.reliancesecurities.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Geojit",
+   "category": "Finance",
+   "url": "https://www.geojit.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Religare",
+   "category": "Finance",
+   "url": "https://www.religareonline.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "JM Financial",
+   "category": "Finance",
+   "url": "https://www.jmfl.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Prabhudas Lilladher",
+   "category": "Finance",
+   "url": "https://www.plindia.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Ventura",
+   "category": "Finance",
+   "url": "https://www.ventura1.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Bonanza",
+   "category": "Finance",
+   "url": "https://www.bonanzaonline.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Tradejini",
+   "category": "Finance",
+   "url": "https://www.tradejini.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Zebu",
+   "category": "Finance",
+   "url": "https://www.zebuetrade.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Choice Broking",
+   "category": "Finance",
+   "url": "https://www.choicebroking.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Ashika",
+   "category": "Finance",
+   "url": "https://www.ashikagroup.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "CoinDCX",
+   "category": "Finance",
+   "url": "https://coindcx.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "WazirX",
+   "category": "Finance",
+   "url": "https://wazirx.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "CoinSwitch",
+   "category": "Finance",
+   "url": "https://coinswitch.co/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Mudrex",
+   "category": "Finance",
+   "url": "https://mudrex.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Zebpay",
+   "category": "Finance",
+   "url": "https://zebpay.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Giottus",
+   "category": "Finance",
+   "url": "https://www.giottus.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "BuyUcoin",
+   "category": "Finance",
+   "url": "https://www.buyucoin.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Unocoin",
+   "category": "Finance",
+   "url": "https://www.unocoin.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Binance Login",
+   "category": "Finance",
+   "url": "https://www.binance.com/en/login",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "KuCoin",
+   "category": "Finance",
+   "url": "https://www.kucoin.com/login",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "INDmoney",
+   "category": "Finance",
+   "url": "https://www.indmoney.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "ET Money",
+   "category": "Finance",
+   "url": "https://www.etmoney.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Kuvera",
+   "category": "Finance",
+   "url": "https://kuvera.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Paytm Money",
+   "category": "Finance",
+   "url": "https://www.paytmmoney.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "smallcase",
+   "category": "Finance",
+   "url": "https://www.smallcase.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Scripbox",
+   "category": "Finance",
+   "url": "https://scripbox.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Cube Wealth",
+   "category": "Finance",
+   "url": "https://www.cubewealth.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Dezerv",
+   "category": "Finance",
+   "url": "https://www.dezerv.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "GoldenPi",
+   "category": "Finance",
+   "url": "https://www.goldenpi.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Wint Wealth",
+   "category": "Finance",
+   "url": "https://www.wintwealth.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Grip",
+   "category": "Finance",
+   "url": "https://www.gripinvest.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Leher",
+   "category": "Finance",
+   "url": "https://leher.app/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Tyke",
+   "category": "Finance",
+   "url": "https://www.tykeinvest.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Moneycontrol",
+   "category": "Finance",
+   "url": "https://www.moneycontrol.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "email",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Tickertape",
+   "category": "Finance",
+   "url": "https://www.tickertape.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "email",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Trendlyne",
+   "category": "Finance",
+   "url": "https://www.trendlyne.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "email",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Tijori",
+   "category": "Finance",
+   "url": "https://www.tijorifinance.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "email",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Sensibull",
+   "category": "Finance",
+   "url": "https://www.sensibull.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "email",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Opstra",
+   "category": "Finance",
+   "url": "https://opstra.definedge.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "email",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Streak",
+   "category": "Finance",
+   "url": "https://www.streak.world/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "email",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Tradetron",
+   "category": "Finance",
+   "url": "https://tradetron.tech/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "email",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Quantsapp",
+   "category": "Finance",
+   "url": "https://quantsapp.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "email",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Definedge",
+   "category": "Finance",
+   "url": "https://www.definedge.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "email",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "StockGro",
+   "category": "Finance",
+   "url": "https://www.stockgro.club/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "email",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "FrontPage",
+   "category": "Finance",
+   "url": "https://frontpage.co.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "email",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Nifty Trader",
+   "category": "Finance",
+   "url": "https://www.niftytrader.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "email",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "create a new account"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Spotify",
+   "category": "Entertainment",
+   "url": "https://accounts.spotify.com/en/password-reset",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": false
+  },
+  {
+   "name": "Apple Music",
+   "category": "Entertainment",
+   "url": "https://music.apple.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "YouTube Music",
+   "category": "Entertainment",
+   "url": "https://music.youtube.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "SoundCloud Login",
+   "category": "Entertainment",
+   "url": "https://soundcloud.com/forgot-password",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Deezer",
+   "category": "Entertainment",
+   "url": "https://www.deezer.com/password/reset",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Tidal",
+   "category": "Entertainment",
+   "url": "https://tidal.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Amazon Music",
+   "category": "Entertainment",
+   "url": "https://music.amazon.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Audiomack",
+   "category": "Entertainment",
+   "url": "https://audiomack.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Bandcamp",
+   "category": "Entertainment",
+   "url": "https://bandcamp.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Qobuz",
+   "category": "Entertainment",
+   "url": "https://www.qobuz.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Apple Podcasts",
+   "category": "Entertainment",
+   "url": "https://podcasts.apple.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Pocket Casts",
+   "category": "Entertainment",
+   "url": "https://pocketcasts.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Castbox",
+   "category": "Entertainment",
+   "url": "https://castbox.fm/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Steam",
+   "category": "Entertainment",
+   "url": "https://store.steampowered.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Epic Games",
+   "category": "Entertainment",
+   "url": "https://www.epicgames.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "GOG",
+   "category": "Entertainment",
+   "url": "https://www.gog.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "itch.io",
+   "category": "Entertainment",
+   "url": "https://itch.io/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Roblox",
+   "category": "Entertainment",
+   "url": "https://www.roblox.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Twitch",
+   "category": "Entertainment",
+   "url": "https://www.twitch.tv/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Kick",
+   "category": "Entertainment",
+   "url": "https://kick.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Rumble",
+   "category": "Entertainment",
+   "url": "https://rumble.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Crunchyroll",
+   "category": "Entertainment",
+   "url": "https://www.crunchyroll.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "HIDIVE",
+   "category": "Entertainment",
+   "url": "https://www.hidive.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Bilibili",
+   "category": "Entertainment",
+   "url": "https://www.bilibili.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Dailymotion",
+   "category": "Entertainment",
+   "url": "https://www.dailymotion.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Vimeo Login",
+   "category": "Entertainment",
+   "url": "https://vimeo.com/forgot_password",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Tubi",
+   "category": "Entertainment",
+   "url": "https://tubitv.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Pluto TV",
+   "category": "Entertainment",
+   "url": "https://pluto.tv/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "The Roku Channel",
+   "category": "Entertainment",
+   "url": "https://therokuchannel.roku.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Plex",
+   "category": "Entertainment",
+   "url": "https://www.plex.tv/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "iQIYI",
+   "category": "Entertainment",
+   "url": "https://www.iq.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Viki",
+   "category": "Entertainment",
+   "url": "https://www.viki.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "WEBTOON",
+   "category": "Entertainment",
+   "url": "https://www.webtoons.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Tapas",
+   "category": "Entertainment",
+   "url": "https://tapas.io/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Wattpad",
+   "category": "Entertainment",
+   "url": "https://www.wattpad.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Audible",
+   "category": "Entertainment",
+   "url": "https://www.audible.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Scribd",
+   "category": "Entertainment",
+   "url": "https://www.scribd.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "AO3",
+   "category": "Entertainment",
+   "url": "https://archiveofourown.org/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Ticketmaster",
+   "category": "Entertainment",
+   "url": "https://www.ticketmaster.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Eventbrite",
+   "category": "Entertainment",
+   "url": "https://www.eventbrite.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "StubHub",
+   "category": "Entertainment",
+   "url": "https://www.stubhub.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "TuneIn",
+   "category": "Entertainment",
+   "url": "https://tunein.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "iHeartRadio",
+   "category": "Entertainment",
+   "url": "https://www.iheart.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "isn't registered",
+    "not linked"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Finvasia",
+   "category": "Finance",
+   "url": "https://shoonya.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Espresso",
+   "category": "Finance",
+   "url": "https://espresso.axisbank.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Stoxkart",
+   "category": "Finance",
+   "url": "https://stoxkart.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Rupeezy",
+   "category": "Finance",
+   "url": "https://rupeezy.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Marketwolf",
+   "category": "Finance",
+   "url": "https://www.marketwolf.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Sahi",
+   "category": "Finance",
+   "url": "https://sahi.co.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Punch",
+   "category": "Finance",
+   "url": "https://punch.trade/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Butterfly",
+   "category": "Finance",
+   "url": "https://www.butterflybroking.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Liquide",
+   "category": "Finance",
+   "url": "https://liquide.life/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Jainam",
+   "category": "Finance",
+   "url": "https://jainam.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "IDBI Capital",
+   "category": "Finance",
+   "url": "https://www.idbipaisabuilder.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "BOB Capital",
+   "category": "Finance",
+   "url": "https://bobcapitalmarket.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Union Bank",
+   "category": "Finance",
+   "url": "https://www.unionbankofindia.co.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Canara Bank",
+   "category": "Finance",
+   "url": "https://canmoney.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "PNB Invest",
+   "category": "Finance",
+   "url": "https://pnbinvest.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Nirmal Bang",
+   "category": "Finance",
+   "url": "https://www.nirmalbang.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "SMC",
+   "category": "Finance",
+   "url": "https://www.smctradeonline.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Systematix",
+   "category": "Finance",
+   "url": "https://www.systematixgroup.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Swastika",
+   "category": "Finance",
+   "url": "https://www.swastika.co.in/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Hem Securities",
+   "category": "Finance",
+   "url": "https://www.hemsecurities.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "SKI Capital",
+   "category": "Finance",
+   "url": "https://www.skicapital.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Anand Rathi",
+   "category": "Finance",
+   "url": "https://www.anandrathi.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "phone",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Screener",
+   "category": "Finance",
+   "url": "https://www.screener.in/login/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "email",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "TradingView",
+   "category": "Finance",
+   "url": "https://www.tradingview.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "email",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Chartink",
+   "category": "Finance",
+   "url": "https://chartink.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "email",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Investing.com",
+   "category": "Finance",
+   "url": "https://in.investing.com/",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "email",
+   "not_exists": [
+    "not registered",
+    "doesn't exist",
+    "no account",
+    "not found",
+    "invalid"
+   ],
+   "exists": [
+    "invalid",
+    "incorrect",
+    "otp",
+    "verify",
+    "sent",
+    "password"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Proton",
+   "category": "Mail",
+   "url": "https://account.proton.me/login",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "email",
+   "not_exists": [
+    "not registered",
+    "not found",
+    "cannot be found"
+   ],
+   "exists": [
+    "password",
+    "code",
+    "verify"
+   ],
+   "generic": true
+  },
+  {
+   "name": "Snapchat",
+   "category": "Social",
+   "url": "https://accounts.snapchat.com/accounts/password_reset_request",
+   "input": "input[type=email]:visible, input[type=tel]:visible, input[type=text]:visible",
+   "accepts": "both",
+   "not_exists": [
+    "not registered",
+    "not found",
+    "cannot be found"
+   ],
+   "exists": [
+    "password",
+    "code",
+    "verify"
+   ],
+   "generic": true
+  }
+ ]
+}

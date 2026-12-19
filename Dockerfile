@@ -1,5 +1,5 @@
 # Production
-FROM python:3.11-slim
+FROM python:3.11-slim-bookworm
 
 RUN pip install uv --no-cache-dir
 
@@ -25,6 +25,9 @@ RUN uv venv $VIRTUAL_ENV && \
     $VIRTUAL_ENV/bin/ghunt --help > /dev/null
 
 ENV GHUNT_ENVIRONMENT_PATH=ghunt
+
+# Chromium for the focus-check engine (browser_check.py / flow_check.py)
+RUN $VIRTUAL_ENV/bin/playwright install --with-deps chromium
 
 COPY . .
 

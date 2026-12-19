@@ -1,8 +1,9 @@
 # FastAPI microservice — standalone development
 # Run with:  docker compose -f docker-compose.dev.yml up -d --build
 #
-# Exposes port 5000 on your host.
-# Your main dev stack (docker-compose.dev.yml) reaches it via host.docker.internal:5000
+# Exposes port 8010 on your host (8000 is already used by the main dev stack's
+# osint-nginx-dev container).
+# Your main dev stack (docker-compose.dev.yml) reaches it via host.docker.internal:8010
 
 services:
   python:
@@ -13,7 +14,7 @@ services:
     restart: unless-stopped
     env_file: .env
     ports:
-      - "8000:8000"
+      - "8010:8000"
     volumes:
       - telegram_photos:/app/Telegram_photos
       - ghunt_config:/app/ghunt
